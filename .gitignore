@@ -1,0 +1,21 @@
+# Результаты работы программы и промежуточные данные (содержат данные сети)
+*.xlsx
+*.xls
+*.log
+*.csv
+
+# Промежуточные JSON-выгрузки
+hosts*.json
+ad-*.json
+snmp.json
+webdev.json
+ssdp.json
+wsd.json
+sadp.json
+
+# База OUI от Wireshark (скачайте отдельно, см. README)
+manuf.txt
+
+# Служебное
+*.tmp
+Thumbs.db

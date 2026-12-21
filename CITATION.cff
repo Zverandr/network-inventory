@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Если вы ссылаетесь на этот проект, используйте приведённые ниже данные."
+title: "Инвентаризация локальной сети → Excel"
+abstract: "Набор PowerShell-скриптов для инвентаризации локальной сети 192.168.1.0/24: сканирование узлов (ICMP/TCP/ARP), Active Directory, SNMP-опрос принтеров и МФУ, WMI/DCOM-сбор с ПК, поиск устройств видеонаблюдения и NAS (SSDP, WS-Discovery, SADP), веб-интерфейсы телефонов и МФУ и формирование отчёта Excel."
+type: software
+authors:
+  - name: "Zverandr"
+    alias: "Zverandr"
+    website: "https://github.com/Zverandr"
+version: "1.0.0"
+date-released: "2026-12-21"
+repository-code: "https://github.com/Zverandr/network-inventory"
+keywords:
+  - "network"
+  - "inventory"
+  - "powershell"
+  - "excel"
+  - "snmp"
+  - "wmi"
+  - "active-directory"
+  - "ssdp"
+  - "ws-discovery"
+  - "sadp"
